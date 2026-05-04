@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Electric Store - Products</title>
+  <link rel="stylesheet" href="style.css">
+ 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="image.png">
+
+</head>
+<body class="products-page"> 
+ 
+
+   <header>
+  <div class="logo">
+    <img src="image.png" alt="Logo">
+    <h1>Electric Store</h1>
+  </div>
+
+ 
+  <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+
+  <nav>
+    <a href="index.html" class="active"><i class="fas fa-home"></i> Home</a>
+    <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+    <a href="price.html"><i class="fas fa-tags"></i> Price List</a>
+    <a href="contact.html"><i class="fas fa-envelope"></i> Contact Us</a>
+  </nav>
+</header>
+
+
+  <main >
+    <h2 style="color: #0083b0;;">Our Products</h2>
+    <div class="filters">
+      <button data-filter="ALL">All</button>
+      <button data-filter="FANS">Fans</button>
+      <button data-filter="GEYSERS">Geysers</button>
+      <button data-filter="CFL">CFL</button>
+      <button data-filter="OTHERS">Others</button>
+    </div>
+
+    <div class="grid" id="productGrid">
+    
+      <div class="card" data-category="FANS">
+        <img src="https://m.media-amazon.com/images/I/81pZcNzZOwL.jpg" alt="Ceiling Fan">
+        <h3>Ceiling Fan X200</h3>
+<p>
+  Experience superior cooling with our <strong>Ceiling Fan X200</strong>.  
+  Equipped with a <b>55W energy-efficient motor</b>, this fan not only reduces your electricity bill 
+  but also ensures whisper-quiet performance for a peaceful environment.  
+  Its <em>modern sleek design</em> makes it a perfect match for any home or office décor, 
+  while its durability guarantees long-lasting comfort.
+</p>
+
+        <a href="docs/ceiling-fan-x200.docx" target="_blank">View Specs</a>
+      </div>
+
+      <div class="card" data-category="FANS">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.gyRon9SFACR7IKz5jLS4ZAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Table Fan">
+        <h3>Table Fan BreezeMax</h3>
+<p>
+  Stay cool and comfortable with the <strong>BreezeMax Table Fan</strong>.  
+  Powered by a <b>45W efficient motor</b>, this fan ensures strong airflow while consuming minimal electricity.  
+  Its <em>adjustable height</em> and <em>oscillating function</em> allow you to direct the breeze exactly where you need it.  
+  Perfect for bedrooms, offices, or small living spaces, combining portability with powerful cooling.
+</p>
+        <a href="docs/table-fan-breeze.docx" target="_blank">View Specs</a>
+      </div>
+
+      <div class="card" data-category="GEYSERS">
+        <img src="https://aulten.shop/cdn/shop/articles/15ltr_geyser_banner.jpg?v=1732014474" alt="Geyser">
+       <h3>Geyser HeatPro 15L</h3>
+<p>
+  The <strong>HeatPro 15L Geyser</strong> provides instant hot water with a <b>15-liter capacity</b>,  
+  making it ideal for small to medium households.  
+  Equipped with a <em>safety valve</em> and <b>fast-heating technology</b>, it ensures both performance and reliability.  
+  Its compact design saves space, while offering consistent warmth for showers and kitchen use.
+</p>
+        <a href="docs/heatpro-15.docx" target="_blank">View Specs</a>
+      </div>
+
+      <div class="card" data-category="GEYSERS">
+        <img src="https://5.imimg.com/data5/WF/UP/MY-63459679/25-litre-electric-geyser-1000x1000.jpg" alt="Geyser">
+      <h3>Geyser AquaSafe 25L</h3>
+<p>
+  Enjoy long-lasting hot water with the <strong>AquaSafe 25L Geyser</strong>.  
+  Designed with a <b>25-liter tank</b>, it is perfect for larger families or extended usage.  
+  Featuring <em>energy-saving technology</em> and an <b>auto cut-off function</b>, it minimizes electricity bills while ensuring maximum safety.  
+  A reliable and durable choice for modern households.
+</p>
+        <a href="docs/aquasafe-25.docx" target="_blank">View Specs</a>
+      </div>
+
+      <div class="card" data-category="CFL">
+        <img src="https://down-sg.img.susercontent.com/file/417dd913d8511f7c3571b73589636368" alt="CFL">
+       <h3>CFL Bright 20W</h3>
+<p>
+  Light up your space with the <strong>CFL Bright 20W</strong>.  
+  This bulb offers <b>long-life durability</b> with a warm, cozy light that is gentle on the eyes.  
+  Ideal for living rooms, bedrooms, or study areas, it delivers excellent brightness while being cost-effective.  
+  An eco-friendly choice for everyday use.
+</p>
+        <a href="docs/cfl-bright20.docx" target="_blank">View Specs</a>
+      </div>
+
+      <div class="card" data-category="CFL">
+        <img src="https://modernelectricaltt.com/11255-tm_thickbox_default/15w-cfl.jpg" alt="CFL">
+        <h3>CFL Eco 15W</h3>
+<p>
+  The <strong>CFL Eco 15W</strong> is designed for <b>energy efficiency</b> without compromising brightness.  
+  Emitting a <em>cool daylight glow</em>, it’s perfect for study rooms, kitchens, and offices where clear lighting is essential.  
+  With low power consumption and long-lasting performance, it’s both budget-friendly and eco-conscious.
+</p>
+        <a href="docs/cfl-eco15.docx" target="_blank">View Specs</a>
+      </div>
+
+      <div class="card" data-category="OTHERS">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.lTPI4wW_5ZWDPrL9TYmz7AHaHR?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Iron">
+       <h3>Electric Iron Pro</h3>
+<p>
+  Smooth out wrinkles with the <strong>Electric Iron Pro</strong>.  
+  Powered by a <b>1200W heating system</b>, it quickly reaches the right temperature for different fabrics.  
+  The <em>non-stick soleplate</em> ensures smooth gliding, while the <b>adjustable temperature control</b> allows safe ironing for cotton, silk, wool, and more.  
+  A must-have appliance for effortless and crisp ironing results.
+</p>
+        <a href="docs/iron-pro.docx" target="_blank">View Specs</a>
+      </div>
+
+      <div class="card" data-category="OTHERS">
+        <img src="https://th.bing.com/th/id/R.8d61f1e9992779f2ce6cacee51cd51b4?rik=jl32ZT4ejEONGw&riu=http%3a%2f%2f5.imimg.com%2fdata5%2fSELLER%2fDefault%2f2024%2f8%2f445650736%2fBX%2fMC%2fYA%2f24324119%2fquick-boil-popular-electric-kettle-1500ml-1000x1000.webp&ehk=C2zQORuP71O01ifyRI5qRfepN%2blV7ebwVuNi5Vhj%2fX0%3d&risl=&pid=ImgRaw&r=0" alt="Kettle">
+        <h3>Electric Kettle QuickBoil</h3>
+<p>
+  Boil water in minutes with the <strong>QuickBoil Electric Kettle</strong>.  
+  Featuring a <b>1.5L stainless steel body</b>, it is durable, stylish, and easy to clean.  
+  The <em>auto shut-off function</em> ensures safety by turning off the kettle once the water is boiled.  
+  Ideal for making tea, coffee, or instant meals quickly and efficiently.
+</p>
+        <a href="docs/kettle-quickboil.docx" target="_blank">View Specs</a>
+      </div>
+    </div>
+  </main>
+
+<footer class="site-footer">
+  <div class="footer-container">
+
+   
+    <div class="footer-col">
+      <h3>Electric Store</h3>
+      <p>
+        At <strong>Electric Store</strong>, we bring you reliable and affordable 
+        electrical appliances that make your life easier and more comfortable. 
+        From fans to geysers, bulbs to kitchen essentials – our products are 
+        trusted by thousands of customers across Pakistan.
+      </p>
+    </div>
+
+    
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="products.html"><i class="fas fa-box-open"></i> Products</a></li>
+        <li><a href="price.html"><i class="fas fa-tags"></i> Price List</a></li>
+        <li><a href="contact.html"><i class="fas fa-phone-alt"></i> Contact Us</a></li>
+      </ul>
+    </div>
+
+       <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p><strong>Electric Store Pvt. Ltd.</strong></p>
+                <p><i class="fas fa-map-marker-alt"></i> Main Market, Saddar Regal Chok, (karachi)Pakistan</p>
+                <p><i class="fas fa-envelope"></i>
+                    <a href="mailto:ahmedyameen33@gmail.com">ahmedyameen33@gmail.com</a>
+                </p>
+                <p><i class="fas fa-phone"></i> +92-315-1265471</p>
+                <p><small>Mon – Sat (9:00 AM – 8:00 PM)</small></p>
+            </div>
+
+  
+    <div class="footer-col">
+      <h4>Stay Connected</h4>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit"><i class="fas fa-paper-plane"></i> Subscribe</button>
+      </form>
+      <br>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Electric Store | All Rights Reserved</p>
+    <p>Designed with ❤️ for our valued customers</p>
+  </div>
+</footer>
+
+
+ <script src="script.js" defer></script>
+ <script src="https://unpkg.com/scrollreveal"></script>
+
+</body>
+</html>
